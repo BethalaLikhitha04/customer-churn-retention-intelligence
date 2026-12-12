@@ -1,0 +1,601 @@
+customer_id,customer_name,contract_type,monthly_charge,churn_probability,risk_tier,revenue_at_risk,recommended_action
+CUST-02104,Zara Singh,Month-to-month,127.06,0.9485944262044442,High,120.53,Personal offer + priority support
+CUST-01683,Rohan Singh,Month-to-month,123.14,0.9424523795941274,High,116.05,Personal offer + priority support
+CUST-02373,Owen Thomas,Month-to-month,116.91,0.9387217241932332,High,109.75,Personal offer + priority support
+CUST-00411,Priya Thomas,Month-to-month,121.49,0.9325817456476957,High,113.3,Personal offer + priority support
+CUST-01653,Rohan Thomas,Month-to-month,96.27,0.9275656742824379,High,89.3,Personal offer + priority support
+CUST-01328,Ethan Wilson,Month-to-month,145.0,0.9130155534309283,High,132.39,Personal offer + priority support
+CUST-00509,Leo Singh,Month-to-month,124.34,0.9090707295745042,High,113.03,Personal offer + priority support
+CUST-02697,Priya Wilson,Month-to-month,96.3,0.9066666429482135,High,87.31,Personal offer + priority support
+CUST-01712,Isha Patel,One year,131.81,0.9013628725331715,High,118.81,Personal offer + priority support
+CUST-02470,Maya Singh,Month-to-month,88.59,0.8997867968913417,High,79.71,Personal offer + priority support
+CUST-01642,Lucas Garcia,Month-to-month,89.96,0.8977941342034041,High,80.77,Personal offer + priority support
+CUST-02371,Meera Garcia,Month-to-month,119.19,0.8969219461734113,High,106.9,Personal offer + priority support
+CUST-02364,Ethan Wilson,Month-to-month,112.03,0.8965992261956753,High,100.45,Personal offer + priority support
+CUST-00077,Lucas Wilson,One year,117.28,0.8962033111658209,High,105.11,Personal offer + priority support
+CUST-00533,Aarav Shah,Month-to-month,110.91,0.8960246618346234,High,99.38,Personal offer + priority support
+CUST-01190,Rohan Thomas,Month-to-month,81.47,0.8945377904375768,High,72.88,Personal offer + priority support
+CUST-01855,Maya Thomas,Month-to-month,72.11,0.8919585636773769,High,64.32,Personal offer + priority support
+CUST-02636,Priya Wilson,Month-to-month,114.97,0.891035351516133,High,102.44,Personal offer + priority support
+CUST-02333,Aarav Kim,Month-to-month,118.29,0.8889056998534356,High,105.15,Personal offer + priority support
+CUST-01974,Meera Brown,Month-to-month,113.44,0.8865577580354792,High,100.57,Personal offer + priority support
+CUST-01489,Sam Patel,Month-to-month,95.22,0.8844628737470523,High,84.22,Personal offer + priority support
+CUST-02384,Noah Singh,Month-to-month,112.25,0.8831579759888423,High,99.13,Personal offer + priority support
+CUST-01913,Rohan Shah,Month-to-month,105.83,0.8826836255488423,High,93.41,Personal offer + priority support
+CUST-00724,Meera Patel,Month-to-month,92.39,0.8801436594355532,High,81.32,Personal offer + priority support
+CUST-01779,Priya Thomas,Month-to-month,115.64,0.8797127839695845,High,101.73,Personal offer + priority support
+CUST-01850,Ethan Garcia,Month-to-month,105.62,0.8791391639065463,High,92.85,Personal offer + priority support
+CUST-01483,Meera Wilson,Month-to-month,106.19,0.8767425770459248,High,93.1,Personal offer + priority support
+CUST-01372,Rohan Garcia,Month-to-month,114.34,0.8766618292486568,High,100.24,Personal offer + priority support
+CUST-02138,Leo Garcia,Month-to-month,112.57,0.8755079933827419,High,98.56,Personal offer + priority support
+CUST-01744,Noah Shah,Month-to-month,109.85,0.8752713384666446,High,96.15,Personal offer + priority support
+CUST-02220,Maya Shah,Month-to-month,90.82,0.8746691387274186,High,79.44,Personal offer + priority support
+CUST-02443,Isha Patel,Month-to-month,108.43,0.8723001680565295,High,94.58,Personal offer + priority support
+CUST-00520,Priya Kim,Month-to-month,80.25,0.8705077078270883,High,69.86,Personal offer + priority support
+CUST-01005,Owen Brown,Month-to-month,71.13,0.8690571442474013,High,61.82,Personal offer + priority support
+CUST-01055,Leo Wilson,Month-to-month,73.61,0.868516308444746,High,63.93,Personal offer + priority support
+CUST-00674,Isha Garcia,Month-to-month,104.84,0.8682237853204527,High,91.02,Personal offer + priority support
+CUST-01021,Meera Kim,Month-to-month,91.47,0.8668892406298372,High,79.29,Personal offer + priority support
+CUST-01034,Isha Garcia,Month-to-month,128.32,0.8662735413472863,High,111.16,Personal offer + priority support
+CUST-00659,Maya Kim,Month-to-month,78.69,0.8660506330642919,High,68.15,Personal offer + priority support
+CUST-02663,Leah Kim,Two year,110.9,0.8650243536151618,High,95.93,Personal offer + priority support
+CUST-02108,Owen Garcia,Month-to-month,94.68,0.8647582410954305,High,81.88,Personal offer + priority support
+CUST-00588,Aarav Wilson,Month-to-month,119.81,0.8638637806348196,High,103.5,Personal offer + priority support
+CUST-00357,Zara Garcia,Month-to-month,89.12,0.8638296760968437,High,76.98,Personal offer + priority support
+CUST-01286,Maya Kim,One year,119.7,0.8629584313141683,High,103.3,Personal offer + priority support
+CUST-02674,Nia Kim,Month-to-month,87.03,0.8627383863066388,High,75.08,Personal offer + priority support
+CUST-02177,Ethan Thomas,Month-to-month,110.72,0.861319424300607,High,95.37,Personal offer + priority support
+CUST-02315,Owen Brown,Month-to-month,104.19,0.8589456654820486,High,89.49,Personal offer + priority support
+CUST-01379,Lucas Thomas,One year,133.85,0.8581207319780493,High,114.86,Personal offer + priority support
+CUST-02314,Nia Thomas,Month-to-month,111.0,0.8566903173183773,High,95.09,Personal offer + priority support
+CUST-00359,Priya Brown,Month-to-month,117.27,0.856051118075635,High,100.39,Personal offer + priority support
+CUST-01881,Lucas Kim,Month-to-month,94.36,0.8548122599767637,High,80.66,Personal offer + priority support
+CUST-00464,Noah Wilson,Month-to-month,73.09,0.8541037906467429,High,62.43,Personal offer + priority support
+CUST-02866,Leah Kim,Month-to-month,104.03,0.8539081478648037,High,88.83,Personal offer + priority support
+CUST-00664,Lucas Shah,Month-to-month,78.76,0.8536054836782242,High,67.23,Personal offer + priority support
+CUST-01935,Noah Wilson,Month-to-month,109.67,0.8535170920092344,High,93.61,Personal offer + priority support
+CUST-02263,Priya Singh,Month-to-month,101.58,0.8533042707484776,High,86.68,Personal offer + priority support
+CUST-01432,Rohan Thomas,Month-to-month,133.62,0.8532047112470629,High,114.01,Personal offer + priority support
+CUST-02202,Nia Thomas,Month-to-month,74.84,0.8530208417180897,High,63.84,Personal offer + priority support
+CUST-01453,Anika Shah,Month-to-month,90.53,0.8525025377387794,High,77.18,Personal offer + priority support
+CUST-00581,Noah Patel,Month-to-month,81.26,0.8514407384733483,High,69.19,Personal offer + priority support
+CUST-01915,Ethan Brown,Month-to-month,90.47,0.851007790921188,High,76.99,Personal offer + priority support
+CUST-02743,Owen Patel,Month-to-month,145.0,0.8509711789992429,High,123.39,Personal offer + priority support
+CUST-00285,Nia Shah,Month-to-month,113.51,0.8500852856308511,High,96.49,Personal offer + priority support
+CUST-00280,Lucas Thomas,Month-to-month,107.06,0.8498942646060998,High,90.99,Personal offer + priority support
+CUST-00620,Leo Garcia,Month-to-month,68.78,0.8497086773532213,High,58.44,Personal offer + priority support
+CUST-00429,Meera Patel,Month-to-month,94.68,0.8484730752647393,High,80.33,Personal offer + priority support
+CUST-02781,Zara Kim,Month-to-month,87.78,0.8484453470757489,High,74.48,Personal offer + priority support
+CUST-00858,Leah Shah,Month-to-month,110.52,0.848336021324264,High,93.76,Personal offer + priority support
+CUST-02646,Noah Brown,Month-to-month,103.3,0.8477268742222088,High,87.57,Personal offer + priority support
+CUST-02946,Sam Thomas,Month-to-month,92.68,0.8476076898478649,High,78.56,Personal offer + priority support
+CUST-01238,Leo Brown,One year,98.64,0.8472496146399437,High,83.57,Personal offer + priority support
+CUST-00830,Leo Wilson,Month-to-month,86.52,0.8461113090926328,High,73.21,Personal offer + priority support
+CUST-01816,Maya Brown,Month-to-month,104.69,0.8426213727330933,High,88.21,Personal offer + priority support
+CUST-02205,Leo Garcia,Month-to-month,97.43,0.8416746947627054,High,82.0,Personal offer + priority support
+CUST-00998,Anika Thomas,Month-to-month,59.77,0.8411010788452632,High,50.27,Personal offer + priority support
+CUST-01361,Owen Thomas,Month-to-month,59.35,0.840548980734135,High,49.89,Personal offer + priority support
+CUST-02861,Aarav Thomas,Month-to-month,114.84,0.8390619922205652,High,96.36,Personal offer + priority support
+CUST-00480,Aarav Thomas,Month-to-month,68.23,0.8390536768866296,High,57.25,Personal offer + priority support
+CUST-00788,Noah Thomas,One year,143.92,0.8388966234301193,High,120.73,Personal offer + priority support
+CUST-00744,Noah Garcia,Month-to-month,88.32,0.8378476278291682,High,74.0,Personal offer + priority support
+CUST-02266,Maya Garcia,One year,131.77,0.8374777336730983,High,110.35,Personal offer + priority support
+CUST-02360,Owen Singh,Month-to-month,88.76,0.8371004043478508,High,74.3,Personal offer + priority support
+CUST-01739,Owen Garcia,Month-to-month,94.19,0.8365378009568453,High,78.79,Personal offer + priority support
+CUST-01085,Zara Brown,Month-to-month,92.75,0.8361231332917591,High,77.55,Personal offer + priority support
+CUST-02881,Meera Wilson,One year,125.56,0.8359453204033396,High,104.96,Personal offer + priority support
+CUST-01891,Noah Shah,Month-to-month,105.12,0.835615252029877,High,87.84,Personal offer + priority support
+CUST-02106,Isha Kim,Month-to-month,109.88,0.8353617705193129,High,91.79,Personal offer + priority support
+CUST-02051,Sam Kim,Two year,113.68,0.8353136294848786,High,94.96,Personal offer + priority support
+CUST-02340,Maya Patel,Month-to-month,92.88,0.8352063532277069,High,77.57,Personal offer + priority support
+CUST-01463,Noah Brown,Month-to-month,103.01,0.8349663328685966,High,86.01,Personal offer + priority support
+CUST-00898,Owen Patel,Month-to-month,131.4,0.8334443273127058,High,109.51,Personal offer + priority support
+CUST-00838,Lucas Garcia,Month-to-month,122.99,0.8333162077681415,High,102.49,Personal offer + priority support
+CUST-02488,Zara Wilson,Month-to-month,69.68,0.8331276255845458,High,58.05,Personal offer + priority support
+CUST-00117,Anika Garcia,Month-to-month,105.99,0.832629392082968,High,88.25,Personal offer + priority support
+CUST-02583,Ethan Shah,One year,121.32,0.8316922089948003,High,100.9,Personal offer + priority support
+CUST-02792,Zara Garcia,Month-to-month,93.62,0.8312859178855525,High,77.82,Personal offer + priority support
+CUST-01225,Noah Wilson,Month-to-month,133.77,0.8312006161027172,High,111.19,Personal offer + priority support
+CUST-01624,Lucas Shah,Month-to-month,74.37,0.8294294696666956,High,61.68,Personal offer + priority support
+CUST-01136,Ethan Garcia,Month-to-month,91.42,0.8292396085854964,High,75.81,Personal offer + priority support
+CUST-02033,Zara Singh,Month-to-month,105.33,0.8289942815157119,High,87.32,Personal offer + priority support
+CUST-02475,Sam Thomas,Month-to-month,75.7,0.8280169664826407,High,62.68,Personal offer + priority support
+CUST-01976,Noah Shah,Month-to-month,124.65,0.8270798702392066,High,103.1,Personal offer + priority support
+CUST-02700,Leah Singh,Month-to-month,105.27,0.8269392860120403,High,87.05,Personal offer + priority support
+CUST-00526,Owen Brown,Month-to-month,96.21,0.8269030772314334,High,79.56,Personal offer + priority support
+CUST-02929,Leah Garcia,Month-to-month,107.02,0.8266047271989504,High,88.46,Personal offer + priority support
+CUST-01366,Rohan Wilson,Month-to-month,90.46,0.8265819757240053,High,74.77,Personal offer + priority support
+CUST-02805,Leo Patel,Month-to-month,96.63,0.8260855912417528,High,79.82,Personal offer + priority support
+CUST-02752,Zara Patel,Month-to-month,90.46,0.8255651311077346,High,74.68,Personal offer + priority support
+CUST-00008,Nia Brown,Month-to-month,112.04,0.8254263868697355,High,92.48,Personal offer + priority support
+CUST-02171,Owen Thomas,Month-to-month,103.74,0.8250915298739705,High,85.59,Personal offer + priority support
+CUST-02972,Zara Kim,Month-to-month,88.18,0.8249707674266659,High,72.75,Personal offer + priority support
+CUST-00310,Leo Garcia,Month-to-month,90.66,0.8238927213262848,High,74.69,Personal offer + priority support
+CUST-02590,Meera Patel,Month-to-month,86.88,0.8234323571724984,High,71.54,Personal offer + priority support
+CUST-01875,Sam Thomas,Month-to-month,86.22,0.8231212089812552,High,70.97,Personal offer + priority support
+CUST-01502,Noah Wilson,One year,114.83,0.8226460403314081,High,94.46,Personal offer + priority support
+CUST-00913,Leo Kim,Month-to-month,107.72,0.8225762501722287,High,88.61,Personal offer + priority support
+CUST-01937,Rohan Wilson,Month-to-month,72.53,0.8224280636257265,High,59.65,Personal offer + priority support
+CUST-00443,Meera Patel,Month-to-month,104.41,0.8201279640036844,High,85.63,Personal offer + priority support
+CUST-02293,Anika Thomas,Month-to-month,110.85,0.8195232342729014,High,90.84,Personal offer + priority support
+CUST-02654,Anika Thomas,Month-to-month,99.94,0.8190486580782652,High,81.86,Personal offer + priority support
+CUST-01526,Leah Garcia,Month-to-month,115.56,0.8188622989631953,High,94.63,Personal offer + priority support
+CUST-01487,Nia Garcia,Month-to-month,76.88,0.8185717488166516,High,62.93,Personal offer + priority support
+CUST-00303,Aarav Kim,Month-to-month,101.74,0.8183290762153317,High,83.26,Personal offer + priority support
+CUST-02804,Anika Singh,Month-to-month,96.32,0.8182638075987694,High,78.82,Personal offer + priority support
+CUST-01157,Isha Brown,Month-to-month,90.33,0.8170549226033468,High,73.8,Personal offer + priority support
+CUST-00979,Nia Brown,Month-to-month,79.67,0.8167327027144973,High,65.07,Personal offer + priority support
+CUST-00392,Aarav Patel,One year,78.26,0.815864043901961,High,63.85,Personal offer + priority support
+CUST-00753,Isha Shah,Month-to-month,78.05,0.8152236340881146,High,63.63,Personal offer + priority support
+CUST-00229,Noah Patel,Month-to-month,118.47,0.814470621652237,High,96.49,Personal offer + priority support
+CUST-02539,Rohan Garcia,Month-to-month,109.7,0.8133935873442667,High,89.23,Personal offer + priority support
+CUST-02936,Isha Shah,One year,132.87,0.8128471210615886,High,108.0,Personal offer + priority support
+CUST-01415,Zara Kim,Month-to-month,119.63,0.8120224381316542,High,97.14,Personal offer + priority support
+CUST-02815,Noah Patel,Month-to-month,71.4,0.811750092392863,High,57.96,Personal offer + priority support
+CUST-01110,Noah Wilson,Month-to-month,57.2,0.811014672897809,High,46.39,Personal offer + priority support
+CUST-02699,Meera Garcia,Month-to-month,85.27,0.810990925126237,High,69.15,Personal offer + priority support
+CUST-02708,Zara Garcia,Month-to-month,100.69,0.8101134838386633,High,81.57,Personal offer + priority support
+CUST-01014,Sam Kim,Month-to-month,89.12,0.8099569398577503,High,72.18,Personal offer + priority support
+CUST-02566,Anika Thomas,One year,115.91,0.8098918837481957,High,93.87,Personal offer + priority support
+CUST-01877,Leah Brown,Month-to-month,89.81,0.8098497549086664,High,72.73,Personal offer + priority support
+CUST-02346,Meera Brown,Month-to-month,110.41,0.8094618538044372,High,89.37,Personal offer + priority support
+CUST-01607,Rohan Wilson,Month-to-month,97.01,0.8091324025551458,High,78.49,Personal offer + priority support
+CUST-02331,Nia Thomas,Month-to-month,102.42,0.808584779035221,High,82.82,Personal offer + priority support
+CUST-02152,Anika Garcia,Month-to-month,115.14,0.8084317611032688,High,93.08,Personal offer + priority support
+CUST-00704,Isha Garcia,Month-to-month,55.51,0.8080836974602996,High,44.86,Personal offer + priority support
+CUST-00508,Noah Singh,Month-to-month,82.02,0.8080836351589102,High,66.28,Personal offer + priority support
+CUST-01886,Meera Singh,One year,134.58,0.8078741310941362,High,108.72,Personal offer + priority support
+CUST-00160,Rohan Garcia,Month-to-month,113.72,0.8075461159060464,High,91.83,Personal offer + priority support
+CUST-01138,Zara Shah,Month-to-month,81.66,0.8074431296245275,High,65.94,Personal offer + priority support
+CUST-02427,Maya Thomas,One year,129.61,0.8072571161795142,High,104.63,Personal offer + priority support
+CUST-01854,Anika Patel,Month-to-month,83.31,0.8067661047416937,High,67.21,Personal offer + priority support
+CUST-00157,Aarav Wilson,Month-to-month,62.85,0.8055007555918835,High,50.63,Personal offer + priority support
+CUST-00532,Nia Singh,Month-to-month,85.1,0.8048159090389131,High,68.49,Personal offer + priority support
+CUST-00893,Zara Wilson,Month-to-month,98.4,0.804062867731453,High,79.12,Personal offer + priority support
+CUST-00408,Maya Wilson,Month-to-month,99.43,0.803622427706308,High,79.9,Personal offer + priority support
+CUST-02839,Isha Singh,Month-to-month,86.38,0.8034875204746561,High,69.41,Personal offer + priority support
+CUST-01769,Lucas Shah,Two year,113.51,0.8034415804735274,High,91.2,Personal offer + priority support
+CUST-00053,Lucas Kim,Month-to-month,108.81,0.8031199992825653,High,87.39,Personal offer + priority support
+CUST-02244,Zara Shah,Month-to-month,93.43,0.8030867350556072,High,75.03,Personal offer + priority support
+CUST-01806,Zara Wilson,Month-to-month,59.71,0.8026917260204444,High,47.93,Personal offer + priority support
+CUST-00970,Maya Kim,Month-to-month,121.88,0.802665835925038,High,97.83,Personal offer + priority support
+CUST-02474,Leah Singh,Month-to-month,101.92,0.802574636495939,High,81.8,Personal offer + priority support
+CUST-01532,Lucas Wilson,Month-to-month,97.71,0.8025179646144901,High,78.41,Personal offer + priority support
+CUST-02399,Owen Patel,Month-to-month,79.43,0.8023664532977921,High,63.73,Personal offer + priority support
+CUST-01527,Rohan Garcia,Month-to-month,137.63,0.8021691920755886,High,110.4,Personal offer + priority support
+CUST-02219,Zara Garcia,Two year,115.04,0.8020214673170921,High,92.26,Personal offer + priority support
+CUST-00584,Ethan Singh,Month-to-month,62.33,0.8019773366387389,High,49.99,Personal offer + priority support
+CUST-01943,Ethan Singh,Month-to-month,105.62,0.8018692021981666,High,84.69,Personal offer + priority support
+CUST-01234,Lucas Shah,Month-to-month,120.2,0.8018682204774366,High,96.38,Personal offer + priority support
+CUST-02556,Leah Singh,Two year,118.72,0.8016779177790434,High,95.18,Personal offer + priority support
+CUST-01236,Anika Singh,Month-to-month,111.43,0.8016624906078385,High,89.33,Personal offer + priority support
+CUST-01113,Zara Brown,Month-to-month,81.76,0.801229967594728,High,65.51,Personal offer + priority support
+CUST-01556,Priya Garcia,Month-to-month,93.3,0.8010077241311575,High,74.73,Personal offer + priority support
+CUST-00846,Leah Brown,Month-to-month,62.63,0.8009506663921823,High,50.16,Personal offer + priority support
+CUST-01798,Ethan Brown,Month-to-month,73.14,0.8005792461403763,High,58.55,Personal offer + priority support
+CUST-02074,Zara Patel,Month-to-month,110.06,0.7999426647601444,High,88.04,Personal offer + priority support
+CUST-00619,Lucas Wilson,Month-to-month,85.73,0.7997763493978617,High,68.56,Personal offer + priority support
+CUST-01038,Maya Shah,Month-to-month,100.41,0.7997267999722938,High,80.3,Personal offer + priority support
+CUST-02306,Maya Thomas,Month-to-month,116.17,0.7994197941644885,High,92.87,Personal offer + priority support
+CUST-00070,Zara Garcia,Month-to-month,89.85,0.7994072929552769,High,71.83,Personal offer + priority support
+CUST-00176,Leo Brown,Two year,114.13,0.7991299273316533,High,91.2,Personal offer + priority support
+CUST-02269,Leo Garcia,One year,62.18,0.7986346225667479,High,49.66,Personal offer + priority support
+CUST-01882,Owen Wilson,Two year,114.2,0.7981451041910488,High,91.15,Personal offer + priority support
+CUST-00087,Nia Brown,Month-to-month,87.48,0.7979466418555224,High,69.8,Personal offer + priority support
+CUST-01072,Maya Singh,One year,110.49,0.7973765103141731,High,88.1,Personal offer + priority support
+CUST-00618,Isha Garcia,Month-to-month,114.84,0.7969532107621989,High,91.52,Personal offer + priority support
+CUST-00783,Priya Brown,Month-to-month,39.7,0.7961759729213544,High,31.61,Personal offer + priority support
+CUST-00945,Owen Thomas,Month-to-month,82.14,0.79452419987335,High,65.26,Personal offer + priority support
+CUST-00899,Isha Kim,Month-to-month,80.25,0.7942905146565528,High,63.74,Personal offer + priority support
+CUST-02411,Noah Brown,Month-to-month,102.02,0.7935611756080599,High,80.96,Personal offer + priority support
+CUST-02472,Ethan Wilson,Month-to-month,81.23,0.7929345620089958,High,64.41,Personal offer + priority support
+CUST-02975,Aarav Brown,Month-to-month,93.11,0.7925630526167421,High,73.8,Personal offer + priority support
+CUST-02469,Ethan Shah,Month-to-month,71.64,0.7924399466852744,High,56.77,Personal offer + priority support
+CUST-01451,Sam Wilson,Month-to-month,99.17,0.7921637680910225,High,78.56,Personal offer + priority support
+CUST-02574,Aarav Garcia,Month-to-month,101.92,0.7920930480729834,High,80.73,Personal offer + priority support
+CUST-01318,Nia Wilson,One year,134.55,0.7916649867507618,High,106.52,Personal offer + priority support
+CUST-00626,Priya Thomas,Month-to-month,102.06,0.7911584134658823,High,80.75,Personal offer + priority support
+CUST-00884,Maya Garcia,Month-to-month,121.46,0.7909073495520956,High,96.06,Personal offer + priority support
+CUST-00909,Nia Brown,Month-to-month,111.27,0.7906492627868001,High,87.98,Personal offer + priority support
+CUST-01633,Owen Brown,Month-to-month,96.8,0.790513078459036,High,76.52,Personal offer + priority support
+CUST-01456,Meera Wilson,Month-to-month,101.61,0.7904696924182446,High,80.32,Personal offer + priority support
+CUST-02997,Anika Kim,Month-to-month,61.61,0.7902441427985528,High,48.69,Personal offer + priority support
+CUST-01538,Owen Garcia,Month-to-month,77.56,0.7897854253646037,High,61.26,Personal offer + priority support
+CUST-02207,Rohan Patel,Month-to-month,92.12,0.7892789691087998,High,72.71,Personal offer + priority support
+CUST-00575,Meera Thomas,Month-to-month,74.08,0.7892320735877708,High,58.47,Personal offer + priority support
+CUST-00169,Maya Singh,Month-to-month,89.03,0.7884356005208827,High,70.19,Personal offer + priority support
+CUST-00083,Anika Wilson,Month-to-month,94.68,0.7883374307356796,High,74.64,Personal offer + priority support
+CUST-01368,Ethan Patel,One year,120.4,0.788136948505899,High,94.89,Personal offer + priority support
+CUST-02870,Priya Singh,Month-to-month,87.27,0.7877899996372225,High,68.75,Personal offer + priority support
+CUST-01836,Ethan Thomas,Month-to-month,97.02,0.7877103721488151,High,76.42,Personal offer + priority support
+CUST-01365,Leo Wilson,Month-to-month,131.05,0.7875360513699112,High,103.21,Personal offer + priority support
+CUST-01498,Isha Brown,Month-to-month,104.11,0.7875181700537063,High,81.99,Personal offer + priority support
+CUST-02376,Owen Kim,Month-to-month,123.56,0.7870105592002519,High,97.24,Personal offer + priority support
+CUST-01053,Isha Shah,One year,106.51,0.7862175270744044,High,83.74,Personal offer + priority support
+CUST-01588,Noah Patel,Month-to-month,93.5,0.7844009154894108,High,73.34,Personal offer + priority support
+CUST-01747,Nia Shah,Month-to-month,121.16,0.7842946831460382,High,95.03,Personal offer + priority support
+CUST-02103,Meera Kim,Month-to-month,87.93,0.7838926171938501,High,68.93,Personal offer + priority support
+CUST-02222,Ethan Shah,Month-to-month,77.29,0.7837551022506001,High,60.58,Personal offer + priority support
+CUST-02571,Ethan Wilson,Month-to-month,109.78,0.7827673547432309,High,85.93,Personal offer + priority support
+CUST-00073,Leah Patel,One year,131.39,0.7820483197510216,High,102.75,Personal offer + priority support
+CUST-02440,Aarav Shah,Month-to-month,78.32,0.78181199468654,High,61.23,Personal offer + priority support
+CUST-00916,Sam Brown,Month-to-month,55.26,0.7817455123064245,High,43.2,Personal offer + priority support
+CUST-01302,Maya Wilson,Month-to-month,69.27,0.781694061930246,High,54.15,Personal offer + priority support
+CUST-02107,Meera Kim,Month-to-month,139.6,0.7813571399803365,High,109.08,Personal offer + priority support
+CUST-00873,Owen Singh,Month-to-month,94.29,0.7809790634253194,High,73.64,Personal offer + priority support
+CUST-02496,Owen Garcia,Month-to-month,69.76,0.7803119038044868,High,54.43,Personal offer + priority support
+CUST-02368,Sam Patel,Month-to-month,108.41,0.7801385940035648,High,84.57,Personal offer + priority support
+CUST-02728,Zara Kim,Month-to-month,85.73,0.7795004505649124,High,66.83,Personal offer + priority support
+CUST-01382,Lucas Brown,Month-to-month,81.75,0.7792636608624054,High,63.7,Personal offer + priority support
+CUST-02213,Aarav Patel,Two year,91.72,0.7788790076974336,High,71.44,Personal offer + priority support
+CUST-02294,Ethan Kim,Month-to-month,118.05,0.7787557643964712,High,91.93,Personal offer + priority support
+CUST-00069,Rohan Brown,Month-to-month,99.7,0.7786982157957575,High,77.64,Personal offer + priority support
+CUST-02514,Maya Singh,Month-to-month,129.21,0.778461599727174,High,100.59,Personal offer + priority support
+CUST-02073,Noah Thomas,Month-to-month,135.06,0.7779252975987216,High,105.07,Personal offer + priority support
+CUST-02265,Nia Shah,Month-to-month,121.27,0.7775300991890876,High,94.29,Personal offer + priority support
+CUST-01807,Sam Patel,Month-to-month,81.19,0.7773365603504738,High,63.11,Personal offer + priority support
+CUST-00322,Nia Thomas,Month-to-month,70.12,0.7773125442843312,High,54.51,Personal offer + priority support
+CUST-01174,Maya Wilson,Month-to-month,82.31,0.7772319611104866,High,63.97,Personal offer + priority support
+CUST-00374,Zara Thomas,Two year,113.22,0.7769969289113794,High,87.97,Personal offer + priority support
+CUST-00058,Anika Thomas,Month-to-month,86.94,0.7765895654775635,High,67.52,Personal offer + priority support
+CUST-00883,Isha Singh,Month-to-month,68.32,0.7765894249850056,High,53.06,Personal offer + priority support
+CUST-01279,Aarav Patel,Month-to-month,70.78,0.7761499877792877,High,54.94,Personal offer + priority support
+CUST-00388,Anika Shah,Month-to-month,84.89,0.7758891558576004,High,65.87,Personal offer + priority support
+CUST-01579,Priya Patel,One year,106.7,0.7756703988049755,High,82.76,Personal offer + priority support
+CUST-00136,Owen Brown,Month-to-month,84.38,0.7755923012836112,High,65.44,Personal offer + priority support
+CUST-01774,Meera Shah,One year,123.83,0.7753491756836316,High,96.01,Personal offer + priority support
+CUST-00139,Priya Brown,Month-to-month,77.83,0.7746796651065667,High,60.29,Personal offer + priority support
+CUST-02502,Lucas Garcia,Month-to-month,51.52,0.7744139985783819,High,39.9,Personal offer + priority support
+CUST-02487,Ethan Patel,Month-to-month,95.5,0.7742878570271472,High,73.94,Personal offer + priority support
+CUST-02554,Meera Wilson,Month-to-month,94.87,0.7738773974531189,High,73.42,Personal offer + priority support
+CUST-02940,Zara Shah,Month-to-month,107.39,0.77354589474462,High,83.07,Personal offer + priority support
+CUST-02736,Meera Wilson,Month-to-month,81.26,0.7730017384503148,High,62.81,Personal offer + priority support
+CUST-01321,Meera Patel,Month-to-month,77.83,0.7728228782520732,High,60.15,Personal offer + priority support
+CUST-02110,Meera Kim,Month-to-month,99.42,0.7727047115198361,High,76.82,Personal offer + priority support
+CUST-00145,Meera Kim,Month-to-month,101.27,0.7725265035945083,High,78.23,Personal offer + priority support
+CUST-01963,Noah Garcia,Month-to-month,103.23,0.7725214177154007,High,79.75,Personal offer + priority support
+CUST-01941,Meera Garcia,Month-to-month,86.35,0.771995147187938,High,66.66,Personal offer + priority support
+CUST-00728,Rohan Kim,Month-to-month,76.18,0.771924618020246,High,58.81,Personal offer + priority support
+CUST-02873,Maya Brown,Month-to-month,118.97,0.7719144826112452,High,91.83,Personal offer + priority support
+CUST-01063,Anika Patel,One year,91.73,0.771747874159791,High,70.79,Personal offer + priority support
+CUST-00721,Priya Garcia,Month-to-month,95.67,0.7716535812367553,High,73.82,Personal offer + priority support
+CUST-02071,Ethan Garcia,One year,92.8,0.7716075480363003,High,71.61,Personal offer + priority support
+CUST-02518,Owen Brown,Month-to-month,125.04,0.7709125674892803,High,96.39,Personal offer + priority support
+CUST-01586,Lucas Brown,Month-to-month,110.97,0.7707866025490139,High,85.53,Personal offer + priority support
+CUST-02299,Leo Singh,Month-to-month,67.04,0.7706708534854582,High,51.67,Personal offer + priority support
+CUST-01187,Lucas Singh,Month-to-month,111.05,0.7703866087786442,High,85.55,Personal offer + priority support
+CUST-00217,Sam Patel,Month-to-month,68.7,0.7701337624195186,High,52.91,Personal offer + priority support
+CUST-02358,Sam Brown,Month-to-month,91.2,0.7701121575787728,High,70.23,Personal offer + priority support
+CUST-00047,Anika Garcia,Month-to-month,77.18,0.7698772396036012,High,59.42,Personal offer + priority support
+CUST-00230,Rohan Singh,Month-to-month,86.55,0.7696522047708716,High,66.61,Personal offer + priority support
+CUST-00599,Lucas Garcia,Month-to-month,87.43,0.769479248894637,High,67.28,Personal offer + priority support
+CUST-00415,Owen Singh,Month-to-month,79.48,0.7694494641492461,High,61.16,Personal offer + priority support
+CUST-00152,Maya Kim,Month-to-month,105.34,0.7691114357674138,High,81.02,Personal offer + priority support
+CUST-02478,Lucas Brown,Month-to-month,75.0,0.7683825552095706,High,57.63,Personal offer + priority support
+CUST-02559,Zara Wilson,Month-to-month,73.48,0.7681105711968578,High,56.44,Personal offer + priority support
+CUST-01660,Ethan Garcia,Month-to-month,92.18,0.7680761234422124,High,70.8,Personal offer + priority support
+CUST-02884,Isha Wilson,Month-to-month,103.36,0.76792631101517,High,79.37,Personal offer + priority support
+CUST-00791,Nia Patel,Two year,91.56,0.7675351408141955,High,70.28,Personal offer + priority support
+CUST-00560,Meera Patel,Month-to-month,123.43,0.767517581456022,High,94.73,Personal offer + priority support
+CUST-01459,Anika Patel,Month-to-month,59.49,0.767487267479125,High,45.66,Personal offer + priority support
+CUST-01455,Sam Brown,Month-to-month,100.2,0.7674860933086557,High,76.9,Personal offer + priority support
+CUST-02658,Maya Patel,Month-to-month,121.22,0.7674007614455659,High,93.02,Personal offer + priority support
+CUST-01971,Ethan Kim,Month-to-month,115.65,0.7673418654543254,High,88.74,Personal offer + priority support
+CUST-02682,Leo Shah,Month-to-month,70.65,0.7666837229981097,High,54.17,Personal offer + priority support
+CUST-00546,Meera Garcia,Month-to-month,66.52,0.7662998703698365,High,50.97,Personal offer + priority support
+CUST-00924,Zara Brown,Month-to-month,83.57,0.7660395834361612,High,64.02,Personal offer + priority support
+CUST-00759,Ethan Thomas,Month-to-month,92.55,0.7655404970646686,High,70.85,Personal offer + priority support
+CUST-02291,Isha Garcia,Month-to-month,96.03,0.7654959353091126,High,73.51,Personal offer + priority support
+CUST-00919,Maya Patel,Month-to-month,77.42,0.7648072812730142,High,59.21,Personal offer + priority support
+CUST-01745,Leo Shah,Month-to-month,114.84,0.7646614739535372,High,87.81,Personal offer + priority support
+CUST-01013,Zara Garcia,Month-to-month,54.12,0.7645875129526972,High,41.38,Personal offer + priority support
+CUST-01960,Meera Patel,One year,73.84,0.7644752220899774,High,56.45,Personal offer + priority support
+CUST-02366,Ethan Brown,Month-to-month,69.47,0.7634835083465022,High,53.04,Personal offer + priority support
+CUST-01839,Owen Patel,Month-to-month,74.56,0.7634540853466427,High,56.92,Personal offer + priority support
+CUST-02931,Lucas Singh,Month-to-month,92.81,0.7634157932566682,High,70.85,Personal offer + priority support
+CUST-01651,Leo Garcia,Month-to-month,97.29,0.7633785563797527,High,74.27,Personal offer + priority support
+CUST-02938,Leo Shah,Month-to-month,121.4,0.7627632852115624,High,92.6,Personal offer + priority support
+CUST-02349,Zara Patel,Month-to-month,89.55,0.7620503010823797,High,68.24,Personal offer + priority support
+CUST-01019,Priya Shah,One year,107.94,0.7618123638403379,High,82.23,Personal offer + priority support
+CUST-01249,Noah Patel,Month-to-month,102.85,0.7612000958486012,High,78.29,Personal offer + priority support
+CUST-01989,Priya Kim,Month-to-month,89.26,0.7607795447539496,High,67.91,Personal offer + priority support
+CUST-00801,Isha Garcia,Two year,79.57,0.7607181406184805,High,60.53,Personal offer + priority support
+CUST-00502,Owen Singh,Month-to-month,105.61,0.7605998894928104,High,80.33,Personal offer + priority support
+CUST-00203,Anika Thomas,Month-to-month,103.97,0.7605511985868373,High,79.07,Personal offer + priority support
+CUST-00845,Aarav Patel,One year,96.68,0.7605148018284033,High,73.53,Personal offer + priority support
+CUST-02874,Noah Thomas,Month-to-month,88.38,0.7590119288016984,High,67.08,Personal offer + priority support
+CUST-00562,Nia Wilson,Month-to-month,35.0,0.7589481343002867,High,26.56,Personal offer + priority support
+CUST-01944,Priya Wilson,Month-to-month,78.67,0.7587034197160831,High,59.69,Personal offer + priority support
+CUST-00215,Isha Brown,Month-to-month,80.15,0.7583442184145811,High,60.78,Personal offer + priority support
+CUST-00501,Sam Shah,Two year,91.52,0.758229595510821,High,69.39,Personal offer + priority support
+CUST-02888,Isha Kim,Month-to-month,78.94,0.757793633642227,High,59.82,Personal offer + priority support
+CUST-01946,Noah Brown,Month-to-month,59.44,0.757178539751339,High,45.01,Personal offer + priority support
+CUST-02656,Zara Patel,Month-to-month,116.74,0.7570639533399353,High,88.38,Personal offer + priority support
+CUST-02352,Meera Kim,Month-to-month,92.53,0.7567057913759105,High,70.02,Personal offer + priority support
+CUST-02998,Rohan Singh,Month-to-month,86.4,0.756680172550109,High,65.38,Personal offer + priority support
+CUST-02385,Priya Thomas,Two year,103.41,0.7562503174332926,High,78.2,Personal offer + priority support
+CUST-00670,Nia Thomas,Month-to-month,85.88,0.7560164200450755,High,64.93,Personal offer + priority support
+CUST-01851,Nia Brown,Month-to-month,59.23,0.7559919525637152,High,44.78,Personal offer + priority support
+CUST-01121,Maya Shah,Two year,79.65,0.7559910430714759,High,60.21,Personal offer + priority support
+CUST-01395,Noah Kim,Two year,102.79,0.7559191449719327,High,77.7,Personal offer + priority support
+CUST-02095,Priya Thomas,Month-to-month,100.23,0.7558897276500185,High,75.76,Personal offer + priority support
+CUST-02667,Rohan Garcia,Month-to-month,91.77,0.7557485912552643,High,69.36,Personal offer + priority support
+CUST-01358,Lucas Singh,Month-to-month,103.27,0.7556539602255353,High,78.04,Personal offer + priority support
+CUST-02301,Maya Patel,Month-to-month,71.63,0.7554024538466102,High,54.11,Personal offer + priority support
+CUST-02529,Leo Wilson,Month-to-month,77.34,0.7553159832092329,High,58.42,Personal offer + priority support
+CUST-02643,Leo Garcia,Month-to-month,102.16,0.7546644610095992,High,77.1,Personal offer + priority support
+CUST-01180,Priya Brown,Month-to-month,76.18,0.7542516109599018,High,57.46,Personal offer + priority support
+CUST-01872,Rohan Shah,Month-to-month,102.89,0.754142712703188,High,77.59,Personal offer + priority support
+CUST-01159,Zara Patel,Month-to-month,74.2,0.7540446024831954,High,55.95,Personal offer + priority support
+CUST-00974,Sam Brown,Month-to-month,117.2,0.7528934427389035,High,88.24,Personal offer + priority support
+CUST-02823,Leah Brown,One year,76.13,0.7525168813486086,High,57.29,Personal offer + priority support
+CUST-00602,Aarav Brown,Month-to-month,95.17,0.7521965639616746,High,71.59,Personal offer + priority support
+CUST-01740,Lucas Wilson,Month-to-month,77.55,0.7521806384147803,High,58.33,Personal offer + priority support
+CUST-01464,Rohan Garcia,One year,106.94,0.7518108089701301,High,80.4,Personal offer + priority support
+CUST-00701,Nia Shah,Month-to-month,101.67,0.7511315077787676,High,76.37,Personal offer + priority support
+CUST-02499,Meera Kim,Month-to-month,75.97,0.7509414139494014,High,57.05,Personal offer + priority support
+CUST-01916,Leah Patel,Month-to-month,104.87,0.750848546759368,High,78.74,Personal offer + priority support
+CUST-00827,Leah Brown,Month-to-month,107.78,0.7507108773764871,High,80.91,Personal offer + priority support
+CUST-01669,Zara Patel,Month-to-month,114.14,0.7505851475073568,High,85.67,Personal offer + priority support
+CUST-01789,Anika Kim,Month-to-month,100.21,0.7495225769539204,High,75.11,Personal offer + priority support
+CUST-02462,Anika Kim,Month-to-month,114.27,0.7493627224282666,High,85.63,Personal offer + priority support
+CUST-00921,Priya Garcia,Month-to-month,94.7,0.7487077917423801,High,70.9,Personal offer + priority support
+CUST-01999,Maya Wilson,Month-to-month,120.12,0.7485110687664459,High,89.91,Personal offer + priority support
+CUST-01612,Rohan Wilson,Month-to-month,46.72,0.7484077875213964,High,34.97,Personal offer + priority support
+CUST-01308,Leo Patel,One year,78.45,0.7482047594493831,High,58.7,Personal offer + priority support
+CUST-02423,Leo Wilson,Month-to-month,80.95,0.7480894541312583,High,60.56,Personal offer + priority support
+CUST-02751,Nia Brown,Month-to-month,113.4,0.7478792476906051,High,84.81,Personal offer + priority support
+CUST-01060,Anika Garcia,Month-to-month,90.54,0.7478675743166211,High,67.71,Personal offer + priority support
+CUST-01764,Noah Kim,Month-to-month,99.74,0.747295919257355,High,74.54,Personal offer + priority support
+CUST-01845,Isha Patel,Month-to-month,102.99,0.7471733480789888,High,76.95,Personal offer + priority support
+CUST-01857,Leah Shah,One year,100.16,0.7471678688287553,High,74.84,Personal offer + priority support
+CUST-00938,Zara Patel,One year,115.13,0.7467806743181402,High,85.98,Personal offer + priority support
+CUST-00908,Ethan Patel,Month-to-month,104.21,0.7463868872770443,High,77.78,Personal offer + priority support
+CUST-01577,Leo Kim,Month-to-month,73.6,0.7462325758513204,High,54.92,Personal offer + priority support
+CUST-02223,Aarav Singh,Two year,102.29,0.7461046521141894,High,76.32,Personal offer + priority support
+CUST-02746,Lucas Patel,Month-to-month,96.54,0.7457361270421297,High,71.99,Personal offer + priority support
+CUST-02023,Maya Kim,Month-to-month,119.6,0.7455506291140649,High,89.17,Personal offer + priority support
+CUST-00948,Nia Thomas,Month-to-month,35.0,0.7449822528062697,High,26.07,Personal offer + priority support
+CUST-02523,Leo Thomas,Month-to-month,70.68,0.7449694741951735,High,52.65,Personal offer + priority support
+CUST-02661,Zara Singh,One year,135.44,0.7448180293063852,High,100.88,Personal offer + priority support
+CUST-00798,Sam Shah,Month-to-month,90.54,0.744795840692576,High,67.43,Personal offer + priority support
+CUST-00120,Meera Brown,Month-to-month,99.0,0.7447368359816362,High,73.73,Personal offer + priority support
+CUST-01398,Zara Shah,Month-to-month,102.75,0.7446497193771595,High,76.51,Personal offer + priority support
+CUST-00717,Priya Patel,Month-to-month,78.23,0.744441991662756,High,58.24,Personal offer + priority support
+CUST-01090,Anika Brown,Month-to-month,95.51,0.7440023329445765,High,71.06,Personal offer + priority support
+CUST-01554,Rohan Garcia,One year,145.0,0.7436846070397521,High,107.83,Personal offer + priority support
+CUST-00110,Ethan Shah,Month-to-month,113.23,0.7434735038875891,High,84.18,Personal offer + priority support
+CUST-00495,Anika Wilson,Month-to-month,90.31,0.7431058984781375,High,67.11,Personal offer + priority support
+CUST-00799,Isha Singh,Month-to-month,109.08,0.7430262793565225,High,81.05,Personal offer + priority support
+CUST-01760,Sam Shah,Month-to-month,124.06,0.7428659835315637,High,92.16,Personal offer + priority support
+CUST-02381,Priya Wilson,One year,61.06,0.7427200506295928,High,45.35,Personal offer + priority support
+CUST-00510,Anika Brown,One year,105.29,0.7419204297549366,High,78.12,Personal offer + priority support
+CUST-01115,Leo Patel,Month-to-month,86.85,0.7418014284433884,High,64.43,Personal offer + priority support
+CUST-00874,Leah Garcia,Month-to-month,61.43,0.7412095257604498,High,45.53,Personal offer + priority support
+CUST-02102,Owen Patel,Month-to-month,97.1,0.7411444855684047,High,71.97,Personal offer + priority support
+CUST-01515,Isha Wilson,Month-to-month,113.74,0.7410295904253877,High,84.28,Personal offer + priority support
+CUST-02867,Nia Garcia,Month-to-month,102.89,0.7407466644729364,High,76.22,Personal offer + priority support
+CUST-02428,Ethan Wilson,Two year,101.3,0.740686881093363,High,75.03,Personal offer + priority support
+CUST-00457,Ethan Singh,One year,122.82,0.7405308964683806,High,90.95,Personal offer + priority support
+CUST-00147,Ethan Shah,Month-to-month,37.24,0.7402268905125508,High,27.57,Personal offer + priority support
+CUST-00989,Leo Singh,Month-to-month,111.61,0.7399712348588822,High,82.59,Personal offer + priority support
+CUST-01793,Leah Patel,One year,115.72,0.73952764590796,High,85.58,Personal offer + priority support
+CUST-02484,Aarav Wilson,Month-to-month,80.67,0.7392464804581615,High,59.64,Personal offer + priority support
+CUST-00066,Priya Garcia,Month-to-month,76.83,0.7390502432573384,High,56.78,Personal offer + priority support
+CUST-02209,Isha Shah,Month-to-month,93.84,0.7389361438265127,High,69.34,Personal offer + priority support
+CUST-02412,Zara Shah,Month-to-month,61.3,0.7389190721242019,High,45.3,Personal offer + priority support
+CUST-00623,Leah Kim,Month-to-month,51.81,0.7388764155880905,High,38.28,Personal offer + priority support
+CUST-02576,Owen Singh,Month-to-month,109.35,0.7377122389257218,High,80.67,Personal offer + priority support
+CUST-02400,Zara Thomas,Month-to-month,120.26,0.7375109125949096,High,88.69,Personal offer + priority support
+CUST-01175,Zara Patel,One year,97.02,0.7374493565048245,High,71.55,Personal offer + priority support
+CUST-01192,Anika Patel,Month-to-month,95.23,0.7374105773363901,High,70.22,Personal offer + priority support
+CUST-00790,Owen Shah,Month-to-month,83.04,0.7370926467379293,High,61.21,Personal offer + priority support
+CUST-02506,Leah Brown,Month-to-month,107.86,0.7364625351292591,High,79.43,Personal offer + priority support
+CUST-01909,Sam Brown,Month-to-month,99.8,0.7364482421491887,High,73.5,Personal offer + priority support
+CUST-01953,Anika Thomas,Month-to-month,92.11,0.7362853796626645,High,67.82,Personal offer + priority support
+CUST-02329,Nia Kim,Two year,88.12,0.735239122395145,High,64.79,Personal offer + priority support
+CUST-00129,Meera Shah,Month-to-month,100.86,0.7349127661421484,High,74.12,Personal offer + priority support
+CUST-01754,Noah Garcia,Month-to-month,106.32,0.7345507445500964,High,78.1,Personal offer + priority support
+CUST-00785,Nia Brown,Month-to-month,63.28,0.7344903367689821,High,46.48,Personal offer + priority support
+CUST-01123,Sam Shah,Month-to-month,95.87,0.7342554518778174,High,70.39,Personal offer + priority support
+CUST-00621,Ethan Singh,Month-to-month,57.45,0.7342212715098846,High,42.18,Personal offer + priority support
+CUST-01619,Leo Patel,Month-to-month,58.91,0.7340652880497799,High,43.24,Personal offer + priority support
+CUST-02592,Priya Kim,One year,94.29,0.7339624628231904,High,69.21,Personal offer + priority support
+CUST-01503,Zara Brown,Month-to-month,87.54,0.7330508724249348,High,64.17,Personal offer + priority support
+CUST-02895,Owen Garcia,Month-to-month,117.07,0.7327803280230216,High,85.79,Personal offer + priority support
+CUST-02276,Sam Wilson,Month-to-month,89.33,0.7324820265052021,High,65.43,Personal offer + priority support
+CUST-00281,Priya Garcia,Month-to-month,86.41,0.7322476047391906,High,63.27,Personal offer + priority support
+CUST-01631,Zara Wilson,Month-to-month,79.96,0.7320910988999636,High,58.54,Personal offer + priority support
+CUST-01871,Priya Wilson,Two year,87.43,0.7319506411518958,High,63.99,Personal offer + priority support
+CUST-02834,Rohan Patel,Month-to-month,98.2,0.7317469699655395,High,71.86,Personal offer + priority support
+CUST-00614,Maya Wilson,One year,84.64,0.7317395799260638,High,61.93,Personal offer + priority support
+CUST-01410,Isha Brown,One year,69.7,0.7316453735723909,High,51.0,Personal offer + priority support
+CUST-02433,Nia Patel,Month-to-month,69.22,0.7313816446692215,High,50.63,Personal offer + priority support
+CUST-01493,Noah Patel,Month-to-month,97.74,0.7311284107467669,High,71.46,Personal offer + priority support
+CUST-00535,Aarav Shah,Month-to-month,93.04,0.731014272046996,High,68.01,Personal offer + priority support
+CUST-00635,Noah Kim,Month-to-month,103.56,0.7309972280577125,High,75.7,Personal offer + priority support
+CUST-02255,Noah Thomas,Month-to-month,96.03,0.7305572698461473,High,70.16,Personal offer + priority support
+CUST-01307,Ethan Garcia,Month-to-month,91.17,0.7302379407355059,High,66.58,Personal offer + priority support
+CUST-00273,Lucas Shah,One year,118.76,0.7301396159827531,High,86.71,Personal offer + priority support
+CUST-02628,Nia Singh,Month-to-month,94.88,0.730076640247829,High,69.27,Personal offer + priority support
+CUST-01704,Meera Kim,One year,77.03,0.7296816005511766,High,56.21,Personal offer + priority support
+CUST-02712,Leo Singh,Month-to-month,85.59,0.7293695708065291,High,62.43,Personal offer + priority support
+CUST-02780,Leah Shah,One year,108.49,0.7289682535338299,High,79.09,Personal offer + priority support
+CUST-01617,Isha Garcia,Month-to-month,94.79,0.728878810175513,High,69.09,Personal offer + priority support
+CUST-00386,Lucas Patel,Month-to-month,105.0,0.7284151469122647,High,76.48,Personal offer + priority support
+CUST-00187,Rohan Shah,Month-to-month,81.27,0.7284006579817311,High,59.2,Personal offer + priority support
+CUST-02339,Noah Singh,One year,91.11,0.7283762297071337,High,66.36,Personal offer + priority support
+CUST-00414,Anika Kim,One year,76.55,0.7280583606803015,High,55.73,Personal offer + priority support
+CUST-02871,Leah Patel,Month-to-month,66.12,0.7276923706080441,High,48.12,Personal offer + priority support
+CUST-02045,Rohan Shah,Month-to-month,91.39,0.7275855615851898,High,66.49,Personal offer + priority support
+CUST-02941,Rohan Singh,Month-to-month,115.33,0.7268928302340774,High,83.83,Personal offer + priority support
+CUST-02525,Nia Brown,One year,108.89,0.7263663397760468,High,79.09,Personal offer + priority support
+CUST-02467,Isha Shah,Month-to-month,112.02,0.726337292568571,High,81.36,Personal offer + priority support
+CUST-01645,Aarav Patel,Two year,124.93,0.7260589419525892,High,90.71,Personal offer + priority support
+CUST-02665,Anika Shah,One year,101.34,0.7260015239302742,High,73.57,Personal offer + priority support
+CUST-01605,Leah Shah,One year,82.95,0.7252134657639341,High,60.16,Personal offer + priority support
+CUST-01596,Noah Brown,Month-to-month,98.29,0.7246038931801445,High,71.22,Personal offer + priority support
+CUST-00205,Anika Wilson,Month-to-month,94.34,0.7245792464929343,High,68.36,Personal offer + priority support
+CUST-00857,Zara Brown,Month-to-month,115.61,0.7245236793375268,High,83.76,Personal offer + priority support
+CUST-00677,Aarav Brown,Month-to-month,120.1,0.7245023819008121,High,87.01,Personal offer + priority support
+CUST-02278,Meera Kim,Month-to-month,41.78,0.7243356404169298,High,30.26,Personal offer + priority support
+CUST-02123,Maya Kim,Month-to-month,87.12,0.7231162645459247,High,63.0,Personal offer + priority support
+CUST-00977,Rohan Wilson,Month-to-month,76.56,0.7229675937118979,High,55.35,Personal offer + priority support
+CUST-01656,Leo Patel,Month-to-month,69.18,0.7228019045896574,High,50.0,Personal offer + priority support
+CUST-00178,Sam Thomas,Month-to-month,87.63,0.7224012092465869,High,63.3,Personal offer + priority support
+CUST-02510,Leo Thomas,One year,94.71,0.7222999907900762,High,68.41,Personal offer + priority support
+CUST-02921,Sam Singh,Month-to-month,51.26,0.7218757917867361,High,37.0,Personal offer + priority support
+CUST-00821,Nia Shah,Month-to-month,60.78,0.7207442187352108,High,43.81,Personal offer + priority support
+CUST-00439,Noah Garcia,Month-to-month,42.48,0.7205356241238379,High,30.61,Personal offer + priority support
+CUST-01535,Leo Wilson,Two year,89.64,0.7195297238849878,High,64.5,Personal offer + priority support
+CUST-01889,Ethan Wilson,Month-to-month,84.2,0.7185621301689303,High,60.5,Personal offer + priority support
+CUST-02550,Owen Kim,One year,104.39,0.7184191060996321,High,75.0,Personal offer + priority support
+CUST-00223,Aarav Garcia,One year,138.09,0.7183429983820673,High,99.2,Personal offer + priority support
+CUST-02025,Meera Shah,Month-to-month,77.21,0.7181418698539734,High,55.45,Personal offer + priority support
+CUST-01519,Sam Patel,Month-to-month,89.62,0.718130306035038,High,64.36,Personal offer + priority support
+CUST-00637,Priya Wilson,Month-to-month,105.54,0.7180933450615921,High,75.79,Personal offer + priority support
+CUST-02934,Owen Kim,Month-to-month,103.23,0.7180284272395556,High,74.12,Personal offer + priority support
+CUST-00534,Owen Shah,Month-to-month,101.25,0.7179841478322532,High,72.7,Personal offer + priority support
+CUST-00875,Noah Thomas,Month-to-month,97.19,0.7174903395192769,High,69.73,Personal offer + priority support
+CUST-02030,Maya Shah,Month-to-month,110.69,0.7173086943704917,High,79.4,Personal offer + priority support
+CUST-01044,Aarav Kim,Month-to-month,88.64,0.7170446374990842,High,63.56,Personal offer + priority support
+CUST-00109,Nia Shah,Month-to-month,62.58,0.716626250502664,High,44.85,Personal offer + priority support
+CUST-00937,Zara Patel,One year,84.68,0.7166046377194916,High,60.68,Personal offer + priority support
+CUST-00039,Ethan Singh,Two year,119.97,0.7165846537280934,High,85.97,Personal offer + priority support
+CUST-01738,Lucas Patel,Month-to-month,45.66,0.7162682127309515,High,32.7,Personal offer + priority support
+CUST-02232,Owen Patel,Two year,72.48,0.7162097841900421,High,51.91,Personal offer + priority support
+CUST-02753,Nia Kim,Month-to-month,99.41,0.7161825895901341,High,71.2,Personal offer + priority support
+CUST-02581,Meera Thomas,Month-to-month,90.33,0.7160909692389262,High,64.68,Personal offer + priority support
+CUST-02859,Rohan Shah,Month-to-month,80.25,0.7158603027595231,High,57.45,Personal offer + priority support
+CUST-01511,Lucas Patel,Month-to-month,79.16,0.7153785025204683,High,56.63,Personal offer + priority support
+CUST-00538,Noah Thomas,Month-to-month,89.8,0.7148790384665455,High,64.2,Personal offer + priority support
+CUST-02772,Aarav Patel,Month-to-month,81.68,0.7148552318761964,High,58.39,Personal offer + priority support
+CUST-01083,Meera Brown,Month-to-month,97.51,0.7147458564802694,High,69.69,Personal offer + priority support
+CUST-01026,Ethan Garcia,Month-to-month,51.61,0.7146580629426009,High,36.88,Personal offer + priority support
+CUST-00045,Lucas Thomas,Month-to-month,85.33,0.7143820363206327,High,60.96,Personal offer + priority support
+CUST-02964,Meera Singh,Two year,92.77,0.7141765143023411,High,66.25,Personal offer + priority support
+CUST-01802,Noah Singh,Month-to-month,90.19,0.7138471705172782,High,64.38,Personal offer + priority support
+CUST-01852,Ethan Garcia,Month-to-month,67.1,0.7133932860008314,High,47.87,Personal offer + priority support
+CUST-01926,Zara Garcia,One year,72.44,0.7132931709616731,High,51.67,Personal offer + priority support
+CUST-00159,Leo Shah,Month-to-month,117.18,0.7132246874991935,High,83.58,Personal offer + priority support
+CUST-01821,Isha Garcia,Month-to-month,77.82,0.712953003184035,High,55.48,Personal offer + priority support
+CUST-00469,Aarav Wilson,Month-to-month,58.85,0.7127336301787405,High,41.94,Personal offer + priority support
+CUST-01834,Ethan Garcia,Month-to-month,75.22,0.7124325915315655,High,53.59,Personal offer + priority support
+CUST-02040,Rohan Thomas,Month-to-month,82.52,0.7123497512390685,High,58.78,Personal offer + priority support
+CUST-00385,Nia Kim,Month-to-month,70.34,0.7123096588417943,High,50.1,Personal offer + priority support
+CUST-01417,Priya Patel,Month-to-month,90.59,0.7120644382049195,High,64.51,Personal offer + priority support
+CUST-01485,Zara Wilson,Month-to-month,102.91,0.7114672396292436,High,73.22,Personal offer + priority support
+CUST-01315,Nia Garcia,Month-to-month,97.08,0.711448050285769,High,69.07,Personal offer + priority support
+CUST-02926,Anika Kim,Month-to-month,53.18,0.711399051043859,High,37.83,Personal offer + priority support
+CUST-01052,Leah Kim,Month-to-month,77.25,0.7112005864692162,High,54.94,Personal offer + priority support
+CUST-00707,Ethan Brown,One year,100.93,0.711057497946417,High,71.77,Personal offer + priority support
+CUST-00615,Leo Singh,Month-to-month,95.18,0.7109784890512209,High,67.67,Personal offer + priority support
+CUST-00072,Nia Garcia,One year,71.07,0.7109663653236349,High,50.53,Personal offer + priority support
+CUST-00467,Sam Brown,One year,92.66,0.7106669454689706,High,65.85,Personal offer + priority support
+CUST-00246,Lucas Shah,One year,64.5,0.7103786863446113,High,45.82,Personal offer + priority support
+CUST-02585,Isha Kim,One year,113.41,0.7102579755899462,High,80.55,Personal offer + priority support
+CUST-00720,Owen Garcia,Month-to-month,90.88,0.7100432014764486,High,64.53,Personal offer + priority support
+CUST-00114,Ethan Wilson,Month-to-month,91.32,0.7096623519043286,High,64.81,Personal offer + priority support
+CUST-01437,Aarav Patel,Month-to-month,82.45,0.7095360365750669,High,58.5,Personal offer + priority support
+CUST-02754,Isha Patel,One year,87.57,0.7091961796821317,High,62.1,Personal offer + priority support
+CUST-00737,Leo Brown,Month-to-month,78.29,0.7090471116261283,High,55.51,Personal offer + priority support
+CUST-00330,Lucas Patel,Month-to-month,102.85,0.7086483964914126,High,72.88,Personal offer + priority support
+CUST-00481,Leo Garcia,Two year,98.61,0.7086077041873731,High,69.88,Personal offer + priority support
+CUST-00052,Noah Thomas,Month-to-month,78.43,0.7084949795658606,High,55.57,Personal offer + priority support
+CUST-00531,Maya Singh,Month-to-month,104.31,0.7084883401239361,High,73.9,Personal offer + priority support
+CUST-02626,Owen Singh,Month-to-month,104.72,0.7083376796973538,High,74.18,Personal offer + priority support
+CUST-01853,Maya Garcia,Month-to-month,117.9,0.7083199005256215,High,83.51,Personal offer + priority support
+CUST-01708,Sam Brown,Month-to-month,116.33,0.7079374320212459,High,82.35,Personal offer + priority support
+CUST-01248,Leo Shah,Month-to-month,116.49,0.7077581038320062,High,82.45,Personal offer + priority support
+CUST-01711,Lucas Patel,Month-to-month,72.23,0.7077381849100857,High,51.12,Personal offer + priority support
+CUST-00351,Meera Garcia,Month-to-month,94.57,0.7075492243763938,High,66.91,Personal offer + priority support
+CUST-01342,Anika Shah,Month-to-month,92.55,0.7074491980211957,High,65.47,Personal offer + priority support
+CUST-00663,Aarav Shah,Month-to-month,79.6,0.7068897525242344,High,56.27,Personal offer + priority support
+CUST-01869,Lucas Thomas,Month-to-month,79.13,0.7064411208464758,High,55.9,Personal offer + priority support
+CUST-00091,Leo Kim,Month-to-month,115.26,0.7061418832068469,High,81.39,Personal offer + priority support
+CUST-02076,Aarav Thomas,Month-to-month,83.48,0.7058566066758364,High,58.92,Personal offer + priority support
+CUST-00131,Sam Wilson,Month-to-month,72.8,0.7058229411948187,High,51.38,Personal offer + priority support
+CUST-01452,Priya Thomas,One year,109.81,0.7057882133081939,High,77.5,Personal offer + priority support
+CUST-02788,Maya Wilson,Month-to-month,83.55,0.7051920364023883,High,58.92,Personal offer + priority support
+CUST-01767,Lucas Brown,Month-to-month,79.6,0.7050280552290121,High,56.12,Personal offer + priority support
+CUST-01160,Owen Wilson,Month-to-month,81.61,0.7044066464470211,High,57.49,Personal offer + priority support
+CUST-00750,Anika Brown,Month-to-month,80.48,0.703957736599108,High,56.65,Personal offer + priority support
+CUST-00851,Leah Singh,Month-to-month,145.0,0.7037523913049938,High,102.04,Personal offer + priority support
+CUST-01496,Leo Thomas,Month-to-month,115.53,0.703305555569666,High,81.25,Personal offer + priority support
+CUST-00368,Meera Kim,Month-to-month,113.34,0.7028544573520286,High,79.66,Personal offer + priority support
+CUST-00758,Lucas Singh,One year,107.79,0.7027635162042095,High,75.75,Personal offer + priority support
+CUST-01405,Maya Garcia,Month-to-month,67.66,0.7027089596289641,High,47.55,Personal offer + priority support
+CUST-00366,Leah Wilson,Two year,140.86,0.7025011245783341,High,98.95,Personal offer + priority support
+CUST-01488,Rohan Singh,One year,76.68,0.7024353308922341,High,53.86,Personal offer + priority support
+CUST-01219,Isha Singh,Month-to-month,94.96,0.7019056645402945,High,66.65,Personal offer + priority support
+CUST-01621,Zara Garcia,Month-to-month,100.57,0.7008477372101047,High,70.48,Personal offer + priority support
+CUST-00699,Leah Brown,Month-to-month,89.2,0.7008039959287962,High,62.51,Personal offer + priority support
+CUST-02920,Aarav Garcia,Month-to-month,77.65,0.7007974041160071,High,54.42,Personal offer + priority support
+CUST-02204,Meera Brown,One year,105.85,0.7005188793529947,High,74.15,Personal offer + priority support
+CUST-02405,Sam Singh,Month-to-month,67.5,0.700409665259619,High,47.28,Personal offer + priority support
+CUST-01883,Ethan Patel,Two year,99.45,0.7002626256938566,High,69.64,Personal offer + priority support
+CUST-02292,Leo Kim,Month-to-month,54.1,0.7002452422876667,High,37.88,Personal offer + priority support
+CUST-02789,Leo Patel,Two year,82.49,0.7001957830897857,High,57.76,Personal offer + priority support
+CUST-02435,Zara Brown,Month-to-month,72.79,0.7000969956630998,High,50.96,Personal offer + priority support
+CUST-01725,Noah Shah,Month-to-month,121.97,0.7000702110450419,High,85.39,Personal offer + priority support
+CUST-01819,Maya Thomas,Month-to-month,94.75,0.6997747729158252,Medium,66.3,Retention check-in and plan review
+CUST-01099,Owen Wilson,Two year,95.24,0.6997257256437706,Medium,66.64,Retention check-in and plan review
+CUST-02415,Owen Shah,Month-to-month,85.69,0.6996639431689657,Medium,59.95,Retention check-in and plan review
+CUST-00218,Owen Garcia,One year,63.35,0.6984660466997304,Medium,44.25,Retention check-in and plan review
+CUST-00349,Ethan Kim,Month-to-month,73.86,0.698404157111585,Medium,51.58,Retention check-in and plan review
+CUST-02852,Lucas Kim,Month-to-month,87.39,0.6983922174122141,Medium,61.03,Retention check-in and plan review
+CUST-02494,Isha Shah,Month-to-month,99.87,0.6983253572804686,Medium,69.74,Retention check-in and plan review
+CUST-01293,Leah Singh,One year,91.22,0.6981015881944342,Medium,63.68,Retention check-in and plan review
+CUST-00399,Nia Singh,Month-to-month,103.11,0.6977367099094539,Medium,71.94,Retention check-in and plan review
+CUST-02350,Owen Wilson,Month-to-month,85.26,0.6977260988681975,Medium,59.49,Retention check-in and plan review
+CUST-00387,Meera Garcia,Month-to-month,59.3,0.697715595764557,Medium,41.37,Retention check-in and plan review
+CUST-01128,Priya Shah,Month-to-month,96.68,0.6973812361118864,Medium,67.42,Retention check-in and plan review
+CUST-00975,Nia Thomas,Month-to-month,94.5,0.6972518642211868,Medium,65.89,Retention check-in and plan review
+CUST-02669,Zara Kim,One year,112.74,0.6970867939384664,Medium,78.59,Retention check-in and plan review
+CUST-00823,Sam Singh,Month-to-month,97.45,0.6970446970127064,Medium,67.93,Retention check-in and plan review
+CUST-02786,Meera Thomas,Month-to-month,85.44,0.6969186977220817,Medium,59.54,Retention check-in and plan review
+CUST-01690,Meera Kim,Month-to-month,47.8,0.6968853110378465,Medium,33.31,Retention check-in and plan review
+CUST-02090,Owen Brown,Month-to-month,65.67,0.6968369253252054,Medium,45.76,Retention check-in and plan review
+CUST-01178,Owen Kim,Two year,91.67,0.6967147973314662,Medium,63.87,Retention check-in and plan review
+CUST-02911,Owen Wilson,Month-to-month,85.13,0.6963988358294162,Medium,59.28,Retention check-in and plan review
+CUST-00226,Meera Singh,Month-to-month,77.08,0.6962171672625971,Medium,53.66,Retention check-in and plan review
+CUST-02317,Anika Shah,Month-to-month,82.05,0.696178168508289,Medium,57.12,Retention check-in and plan review
+CUST-02273,Anika Thomas,One year,75.52,0.6960912702695802,Medium,52.57,Retention check-in and plan review
+CUST-00010,Meera Kim,One year,105.94,0.6960815690247297,Medium,73.74,Retention check-in and plan review
+CUST-02703,Priya Wilson,Month-to-month,74.24,0.6955185351895922,Medium,51.64,Retention check-in and plan review
+CUST-00256,Lucas Thomas,One year,99.82,0.6949951033103656,Medium,69.37,Retention check-in and plan review
+CUST-00269,Aarav Singh,Month-to-month,133.46,0.6948936265949477,Medium,92.74,Retention check-in and plan review
+CUST-00337,Isha Wilson,Month-to-month,127.32,0.6942819923755652,Medium,88.4,Retention check-in and plan review
+CUST-00188,Maya Kim,Month-to-month,106.34,0.694153913074802,Medium,73.82,Retention check-in and plan review
+CUST-01778,Sam Garcia,One year,51.57,0.693880194271238,Medium,35.78,Retention check-in and plan review
+CUST-00952,Sam Kim,One year,109.55,0.693854799216649,Medium,76.01,Retention check-in and plan review
+CUST-02327,Sam Garcia,Month-to-month,65.13,0.693533486661151,Medium,45.17,Retention check-in and plan review
+CUST-00279,Leo Patel,Month-to-month,84.06,0.693528902098611,Medium,58.3,Retention check-in and plan review
+CUST-00190,Sam Shah,Month-to-month,88.29,0.6931919883268088,Medium,61.2,Retention check-in and plan review
+CUST-02927,Lucas Garcia,Month-to-month,110.21,0.6931762226302809,Medium,76.39,Retention check-in and plan review
+CUST-01165,Leo Wilson,Month-to-month,113.75,0.6930908818428145,Medium,78.84,Retention check-in and plan review
+CUST-00516,Leo Patel,One year,89.01,0.6925902567429192,Medium,61.65,Retention check-in and plan review
+CUST-02460,Lucas Wilson,Month-to-month,78.25,0.6923194974819299,Medium,54.17,Retention check-in and plan review
+CUST-02454,Priya Shah,One year,105.99,0.692301304945836,Medium,73.38,Retention check-in and plan review
+CUST-00095,Aarav Shah,Two year,116.71,0.6922379978437249,Medium,80.79,Retention check-in and plan review
+CUST-00651,Maya Wilson,One year,97.88,0.6918104803144834,Medium,67.71,Retention check-in and plan review
+CUST-01835,Anika Kim,Month-to-month,78.23,0.6915257537301862,Medium,54.1,Retention check-in and plan review
+CUST-01553,Owen Kim,One year,101.08,0.6915146505204725,Medium,69.9,Retention check-in and plan review
+CUST-00044,Isha Singh,Month-to-month,56.83,0.6914989828996619,Medium,39.3,Retention check-in and plan review
+CUST-00314,Noah Singh,Month-to-month,90.14,0.6911732015770701,Medium,62.3,Retention check-in and plan review
+CUST-02122,Ethan Singh,Month-to-month,58.57,0.6910970061290772,Medium,40.48,Retention check-in and plan review
+CUST-00779,Isha Wilson,Two year,123.31,0.6908328252575024,Medium,85.19,Retention check-in and plan review
+CUST-00817,Rohan Singh,Month-to-month,65.91,0.6908217257642113,Medium,45.53,Retention check-in and plan review
+CUST-02401,Leo Patel,Month-to-month,70.33,0.6904164784841178,Medium,48.56,Retention check-in and plan review
+CUST-01300,Meera Singh,One year,126.42,0.6881556005755616,Medium,87.0,Retention check-in and plan review
+CUST-01562,Noah Brown,Month-to-month,95.17,0.6876108575738495,Medium,65.44,Retention check-in and plan review
+CUST-00910,Ethan Kim,Two year,117.69,0.6875570622272846,Medium,80.92,Retention check-in and plan review
+CUST-00773,Isha Kim,One year,100.36,0.6874570149701017,Medium,68.99,Retention check-in and plan review
+CUST-00148,Owen Kim,One year,56.73,0.6873377206830954,Medium,38.99,Retention check-in and plan review
+CUST-02841,Lucas Garcia,Month-to-month,114.67,0.6872020502327222,Medium,78.8,Retention check-in and plan review
+CUST-02316,Zara Wilson,Month-to-month,69.09,0.6870490618030385,Medium,47.47,Retention check-in and plan review
+CUST-02967,Leah Patel,Month-to-month,67.82,0.6867342153968833,Medium,46.57,Retention check-in and plan review
+CUST-02635,Nia Brown,Month-to-month,74.03,0.6865094254068035,Medium,50.82,Retention check-in and plan review
+CUST-02047,Priya Patel,Month-to-month,105.26,0.6863798564586434,Medium,72.25,Retention check-in and plan review
+CUST-02808,Leo Garcia,Month-to-month,79.62,0.6862073154953275,Medium,54.64,Retention check-in and plan review
+CUST-02637,Maya Kim,Month-to-month,79.73,0.6860736527599128,Medium,54.7,Retention check-in and plan review

@@ -1,0 +1,49 @@
+contract_type,tenure_group,payment_method,customer_count,churned_customers,mrr,average_monthly_charge,churn_rate_pct,revenue_at_risk
+Month-to-month,0-11 months,Bank transfer,56,51,4434.17,79.18160714285715,91.07,4038.26
+Month-to-month,0-11 months,Credit card,79,62,5758.67,72.89455696202532,78.48,4519.46
+Month-to-month,0-11 months,Electronic check,87,75,7188.03,82.62103448275862,86.21,6196.58
+Month-to-month,0-11 months,Mailed check,25,21,1961.58,78.4632,84.0,1647.73
+Month-to-month,12-23 months,Bank transfer,54,43,4064.9900000000002,75.2775925925926,79.63,3236.94
+Month-to-month,12-23 months,Credit card,84,67,7143.11,85.0370238095238,79.76,5697.48
+Month-to-month,12-23 months,Electronic check,95,76,7540.82,79.37705263157895,80.0,6032.66
+Month-to-month,12-23 months,Mailed check,32,25,2393.33,74.7915625,78.12,1869.79
+Month-to-month,24-47 months,Bank transfer,100,68,7559.61,75.59609999999999,68.0,5140.53
+Month-to-month,24-47 months,Credit card,174,127,13553.13,77.89155172413793,72.99,9892.23
+Month-to-month,24-47 months,Electronic check,153,116,12110.65,79.15457516339869,75.82,9181.93
+Month-to-month,24-47 months,Mailed check,89,69,6922.98,77.78629213483146,77.53,5367.25
+Month-to-month,48+ months,Bank transfer,120,68,9296.82,77.4735,56.67,5268.2
+Month-to-month,48+ months,Credit card,170,104,13088.21,76.98947058823529,61.18,8006.9
+Month-to-month,48+ months,Electronic check,180,110,14120.78,78.44877777777778,61.11,8629.37
+Month-to-month,48+ months,Mailed check,82,48,6577.95,80.21890243902439,58.54,3850.51
+One year,0-11 months,Bank transfer,31,28,2538.4,81.88387096774194,90.32,2292.75
+One year,0-11 months,Credit card,41,27,3006.37,73.32609756097561,65.85,1979.8
+One year,0-11 months,Electronic check,41,35,3139.35,76.56951219512194,85.37,2679.93
+One year,0-11 months,Mailed check,15,12,1256.76,83.784,80.0,1005.41
+One year,12-23 months,Bank transfer,30,20,2239.18,74.63933333333333,66.67,1492.79
+One year,12-23 months,Credit card,45,29,3693.02,82.06711111111112,64.44,2379.95
+One year,12-23 months,Electronic check,55,43,4016.25,73.02272727272727,78.18,3139.98
+One year,12-23 months,Mailed check,12,8,924.29,77.02416666666666,66.67,616.19
+One year,24-47 months,Bank transfer,62,34,5210.63,84.04241935483871,54.84,2857.44
+One year,24-47 months,Credit card,92,56,7315.68,79.51826086956522,60.87,4453.02
+One year,24-47 months,Electronic check,98,66,8001.74,81.6504081632653,67.35,5388.93
+One year,24-47 months,Mailed check,26,11,2003.45,77.05576923076923,42.31,847.61
+One year,48+ months,Bank transfer,52,26,4039.2799999999997,77.67846153846153,50.0,2019.64
+One year,48+ months,Credit card,92,45,7152.79,77.74771739130435,48.91,3498.65
+One year,48+ months,Electronic check,96,53,7340.95,76.46822916666666,55.21,4052.82
+One year,48+ months,Mailed check,37,16,2874.85,77.69864864864864,43.24,1243.18
+Two year,0-11 months,Bank transfer,23,16,1784.26,77.57652173913043,69.57,1241.22
+Two year,0-11 months,Credit card,24,17,1700.67,70.86125,70.83,1204.64
+Two year,0-11 months,Electronic check,30,26,2195.31,73.17699999999999,86.67,1902.6
+Two year,0-11 months,Mailed check,14,8,1118.0,79.85714285714286,57.14,638.86
+Two year,12-23 months,Bank transfer,16,9,1447.77,90.485625,56.25,814.37
+Two year,12-23 months,Credit card,24,11,1961.2,81.71666666666667,45.83,898.88
+Two year,12-23 months,Electronic check,31,19,2555.07,82.4216129032258,61.29,1566.01
+Two year,12-23 months,Mailed check,15,12,1162.01,77.46733333333333,80.0,929.61
+Two year,24-47 months,Bank transfer,40,19,2890.9900000000002,72.27475000000001,47.5,1373.22
+Two year,24-47 months,Credit card,70,38,5637.68,80.53828571428572,54.29,3060.45
+Two year,24-47 months,Electronic check,73,46,5542.54,75.92520547945206,63.01,3492.56
+Two year,24-47 months,Mailed check,25,15,2135.85,85.434,60.0,1281.51
+Two year,48+ months,Bank transfer,39,18,3454.0,88.56410256410257,46.15,1594.15
+Two year,48+ months,Credit card,80,37,6395.77,79.947125,46.25,2958.04
+Two year,48+ months,Electronic check,55,24,4228.31,76.87836363636364,43.64,1845.08
+Two year,48+ months,Mailed check,36,14,2973.56,82.5988888888889,38.89,1156.38

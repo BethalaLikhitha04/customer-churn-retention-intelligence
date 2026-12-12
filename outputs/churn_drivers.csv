@@ -1,0 +1,9 @@
+driver,importance
+tenure_months,0.1105
+contract_type,0.036333
+overdue_notices,0.026833
+monthly_charge,0.021833
+total_charges,0.010167
+support_interactions,0.0085
+payment_method,0.007333
+usage_gb,0.0015

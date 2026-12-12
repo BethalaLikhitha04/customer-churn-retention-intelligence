@@ -1,0 +1,10 @@
+{
+  "total_mrr": 235650.81,
+  "revenue_at_risk": 128464.04,
+  "high_risk_customers": 539,
+  "priority_customer_count": 600,
+  "retention_coverage_pct": 20.0,
+  "assumed_retention_success_pct": 30.0,
+  "projected_monthly_revenue_saved": 13076.37,
+  "projected_annual_revenue_saved": 156916.48
+}
